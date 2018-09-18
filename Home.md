@@ -8,6 +8,6 @@ Draggable
 --------
 Description here...
 
-Divider
+SkipDivider
 --------
 Description here...
